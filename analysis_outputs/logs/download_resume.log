@@ -1,0 +1,31 @@
+nohup: ignoring input
+Valid ArXiv IDs found: 687 (Diamond Standard)
+2025-12-08 16:53:58,424 INFO Starting download for 687 papers
+2025-12-08 16:53:58,840 INFO Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=&id_list=0912.36409&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-12-08 16:53:58,845 INFO Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=&id_list=2410.36324&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-12-08 16:53:58,849 INFO Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=&id_list=1001.2024&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-12-08 16:53:58,852 INFO Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=&id_list=2007.2024&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-12-08 16:53:59,428 INFO Got empty first page; stopping generation
+2025-12-08 16:53:59,435 INFO Got first page: 1 of 1 total results
+2025-12-08 16:53:59,440 INFO Got empty first page; stopping generation
+2025-12-08 16:53:59,442 INFO Got empty first page; stopping generation
+2025-12-08 16:54:00,762 INFO Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=&id_list=0912.36409&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-12-08 16:54:00,993 INFO Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=&id_list=2410.36324&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-12-08 16:54:01,051 INFO Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=&id_list=2007.2024&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-12-08 16:54:01,194 INFO Got empty first page; stopping generation
+2025-12-08 16:54:01,415 INFO Got empty first page; stopping generation
+2025-12-08 16:54:01,420 INFO Got empty first page; stopping generation
+2025-12-08 16:54:02,201 INFO Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=&id_list=1001.2024&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-12-08 16:54:02,579 INFO Got first page: 1 of 1 total results
+2025-12-08 16:54:03,102 INFO Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=&id_list=2410.36324&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-12-08 16:54:03,107 INFO Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=&id_list=0912.36409&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-12-08 16:54:03,516 INFO Got empty first page; stopping generation
+2025-12-08 16:54:03,545 INFO Got empty first page; stopping generation
+2025-12-08 16:54:03,605 INFO Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=&id_list=2007.2024&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-12-08 16:54:04,058 INFO Got empty first page; stopping generation
+2025-12-08 16:54:04,500 INFO Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=&id_list=1001.2024&sortBy=relevance&sortOrder=descending&start=0&max_results=100
+2025-12-08 16:54:04,890 ERROR Failed 0912.36409: Arxiv ID 0912.36409 not found via API
+2025-12-08 16:54:04,922 INFO Got first page: 1 of 1 total results
+2025-12-08 16:54:05,047 ERROR Failed 2410.36324: Arxiv ID 2410.36324 not found via API
+2025-12-08 16:54:05,507 ERROR Failed 2007.2024: Arxiv ID 2007.2024 not found via API
+2025-12-08 16:54:07,400 ERROR Failed 1001.2024: API Error: HTTP Error 404: Not Found

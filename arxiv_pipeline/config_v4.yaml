@@ -1,0 +1,21 @@
+# config_v4.yaml (v4.1)
+# Centralized configuration for the arXiv open-access automation pipeline.
+
+data:
+  input_csv: enriched_master.csv
+  download_dir: pdfs
+  text_dir: texts
+  analysis_dir: llm_analysis
+
+models:
+  # Colab / Transformers-friendly model (no AWQ required)
+  colab_model_id: mistralai/Mistral-7B-Instruct-v0.2
+
+  # VPS / vLLM-friendly model (AWQ quantized)
+  vps_model_id: TheBloke/Mistral-7B-Instruct-v0.2-AWQ
+
+extractor:
+  # If the native text layer extraction returns < N characters, optionally run ocrmypdf.
+  # Set to 0 to disable OCR fallback.
+  use_ocr_when_chars_below: 800
+  ocr_lang: eng

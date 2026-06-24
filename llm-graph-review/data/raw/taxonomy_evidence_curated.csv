@@ -1,0 +1,5 @@
+paradigm,core_idea,techniques,strengths,limitations,reported_efficacy
+Enhancer,LLM-derived features enrich GNN inputs,Text encoders; feature fusion; text→graph,Boosts text-rich graphs; easy to add,Costs to embed; quality depends on text,"(example) Node cls: +3–7% over baseline (dataset-dependent)"
+Predictor,Graphs guide LLM via retrieval/conditioning,GNN embeddings; Graph-RAG; constrained decoding,Factuality gains; citations,Prompt/token budget; KG coverage,"(example) QA factuality: -30–50% hallucinations vs no-graph"
+Alignment,Joint text–graph space with contrastive loss,Projections; InfoNCE; cross-modal retrieval,Holistic signals; good retrieval,More complex training; data hungry,"(example) Retrieval R@10: +10–20 points vs unimodal"
+KG-Augmented,Iterative plan→retrieve→verify over KG,Tool-use; path-based rationales; hybrid KGE/LLM,Traceable facts; strong grounding,KG incompleteness; brittleness,"(example) Supporting-triple precision >0.9 on small KGs"
